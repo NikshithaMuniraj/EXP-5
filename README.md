@@ -61,14 +61,16 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-<img width="1299" height="597" alt="image" src="https://github.com/user-attachments/assets/c4a15b4e-824f-40c1-beca-00e1c1b51eff" />
+<img width="1280" height="603" alt="WhatsApp Image 2026-12-05 at 18 43 36" src="https://github.com/user-attachments/assets/feea1244-448d-4350-aacb-596898bb04f2" />
+
 
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/7bfb9b1e-ac73-4635-92df-462b28b068a5" />
+<img width="1280" height="787" alt="WhatsApp Image 2026-12-05 at 18 43 58" src="https://github.com/user-attachments/assets/26a7b9a5-4c0a-4a12-b509-5a2e1e9bc6bc" />
+
 
 
 **Figure 2:** Zener voltage regulator – load regulation
@@ -87,6 +89,7 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### B. Load regulation – simulation
 
+<img width="1550" height="818" alt="{B2E67189-8370-4FA5-ABD5-856E1C286198}" src="https://github.com/user-attachments/assets/5b5e07b9-a972-4e17-8d95-25762086a6f5" />
 
 
 
@@ -132,14 +135,15 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-<img width="1600" height="982" alt="image" src="https://github.com/user-attachments/assets/594a423c-5557-463a-a22a-0f4c8d013b27" />
+<img width="1280" height="784" alt="WhatsApp Image 2026-12-05 at 18 42 33" src="https://github.com/user-attachments/assets/906103c0-878c-45b7-ae33-e85699fb9f39" />
 
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-<img width="1631" height="909" alt="image" src="https://github.com/user-attachments/assets/ed9ecbeb-c61c-4b01-9e92-c80ee5188836" />
+<img width="1280" height="723" alt="WhatsApp Image 2026-12-05 at 18 42 55" src="https://github.com/user-attachments/assets/be3104a1-5945-422b-93f7-9a99dd3830d5" />
+
 
 
 **Figure 6:** Load regulation characteristics
